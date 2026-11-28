@@ -1,0 +1,52 @@
+[versions]
+agp = "9.2.1"
+activity-compose = "1.13.0"
+core-splashscreen = "1.2.0"
+androidx-navigationevent = "1.1.2"
+kotlin = "2.4.0"
+coroutines = "1.10.2"
+coil = "3.5.0"
+okhttp = "5.3.2"
+gson = "2.13.2"
+junit = "4.13.2"
+json = "20240303"
+miuix = "0.9.4"
+miuix-nav = "0.9.4"
+opencc4j = "1.14.0"
+webp-imageio = "0.9.0"
+robolectric = "4.17"
+compose-ui-test = "1.12.0"
+mockito = "5.24.0"
+
+[libraries]
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activity-compose" }
+androidx-core-splashscreen = { group = "androidx.core", name = "core-splashscreen", version.ref = "core-splashscreen" }
+androidx-navigationevent-compose = { group = "androidx.navigationevent", name = "navigationevent-compose-android", version.ref = "androidx-navigationevent" }
+kotlinx-coroutines-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core", version.ref = "coroutines" }
+coil-compose = { group = "io.coil-kt.coil3", name = "coil-compose", version.ref = "coil" }
+# Coil 3 不再内置网络加载器，取图必须显式装一个 fetcher；用 okhttp 版是为了与 core 复用同一套连接池与拦截器。
+coil-network-okhttp = { group = "io.coil-kt.coil3", name = "coil-network-okhttp", version.ref = "coil" }
+okhttp = { group = "com.squareup.okhttp3", name = "okhttp", version.ref = "okhttp" }
+mockwebserver = { group = "com.squareup.okhttp3", name = "mockwebserver", version.ref = "okhttp" }
+gson = { group = "com.google.code.gson", name = "gson", version.ref = "gson" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+# 单元测试用的真 org.json：android.jar 里那套是抛 "Stub!" 的空壳，
+# 分组顺序/热度的编解码正是走 JSONArray，不装这个就只能整段跳过不测。
+json = { group = "org.json", name = "json", version.ref = "json" }
+miuix-icons-android = { group = "top.yukonga.miuix.kmp", name = "miuix-icons-android", version.ref = "miuix" }
+miuix-nav-android = { group = "top.yukonga.miuix.kmp", name = "miuix-nav-android", version.ref = "miuix-nav" }
+miuix-blur-android = { group = "top.yukonga.miuix.kmp", name = "miuix-blur-android", version.ref = "miuix" }
+miuix-ui-android = { group = "top.yukonga.miuix.kmp", name = "miuix-ui-android", version.ref = "miuix" }
+miuix-preference-android = { group = "top.yukonga.miuix.kmp", name = "miuix-preference-android", version.ref = "miuix" }
+opencc4j = { group = "com.github.houbb", name = "opencc4j", version.ref = "opencc4j" }
+webp-imageio = { group = "com.github.usefulness", name = "webp-imageio", version.ref = "webp-imageio" }
+
+robolectric = { group = "org.robolectric", name = "robolectric", version.ref = "robolectric" }
+compose-ui-test = { group = "androidx.compose.ui", name = "ui-test-junit4-android", version.ref = "compose-ui-test" }
+mockito = { group = "org.mockito", name = "mockito-core", version.ref = "mockito" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }

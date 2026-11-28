@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  极光漫画 / Aurora Comic —— 自适应图标。
+  分层口径：整幅品牌图放在 background 层（满幅 108dp），foreground 留空。
+  启动器把 108dp 的画布按 72dp 的遮罩裁出来，于是视觉上等于「画面居中裁到 2/3」，
+  这正是品牌图出图时预留的安全区（主体占画布约 45%），小尺寸下不会顶到遮罩边缘。
+  页面主体已由 drawable-nodpi/ic_launcher_bg.png 烤进去，不再单独拆前景，
+  因此不需要按密度维护前景图，也不会出现各密度错位。
+-->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@drawable/ic_launcher_bg" />
+    <foreground android:drawable="@android:color/transparent" />
+</adaptive-icon>

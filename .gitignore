@@ -1,0 +1,32 @@
+# Gradle 与 Android 构建产物
+.gradle/
+.kotlin/
+build/
+**/build/
+captures/
+.cxx/
+.externalNativeBuild/
+*.apk
+*.aab
+*.ap_
+*.hprof
+
+# 本地环境与 IDE 配置
+local.properties
+local-credentials.properties
+.idea/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+
+# 签名材料，任何情况下都不入库
+signing/
+*.jks
+*.keystore
+*.p12
+signing.properties
+
+# 本地发布脚本与临时文件
+publish.sh
+*.log
