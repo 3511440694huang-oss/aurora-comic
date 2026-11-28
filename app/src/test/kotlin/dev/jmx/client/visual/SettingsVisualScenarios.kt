@@ -39,7 +39,7 @@ abstract class SettingsVisualScenarios : VisualHarness() {
                 innerPadding = PaddingValues(), repository = repository,
                 themeMode = if (dark) AppThemeMode.DARK else AppThemeMode.LIGHT,
                 onThemeModeChanged = {}, autoCheckIn = false, onAutoCheckInChanged = {},
-                autoCheckUpdates = false, checkingForUpdates = false, currentVersion = "2.9.6",
+                autoCheckUpdates = false, checkingForUpdates = false, currentVersion = "1.0.0",
                 onAutoCheckUpdatesChanged = {}, onCheckForUpdates = {}, onImageHostChanged = {},
                 onContentLanguageChanged = {}, onTopBarBlurStyleChanged = {},
                 onLiquidGlassNavBarChanged = {}, onFloatingNavBarStyleChanged = {},
